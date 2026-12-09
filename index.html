@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Unidad, Salud y Conciencia: bienestar integral, prevención, conciencia y desarrollo humano.">
+<meta name="theme-color" content="#071512">
+<title>Unidad · Salud · Conciencia</title>
+<style>
+:root{--bg:#071512;--panel:#0d211b;--panel2:#102a22;--green:#8de0ae;--mint:#c8f5d8;--text:#f2f7f3;--muted:#a8bcb0;--line:rgba(174,230,194,.16);--glow:rgba(89,220,145,.16)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(7,21,18,.88);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:12px;font-weight:750;letter-spacing:.12em;font-size:13px}.mark{width:36px;height:36px;border:1px solid #77d69c;border-radius:50%;display:grid;place-items:center;color:var(--green);font-size:18px;box-shadow:0 0 24px var(--glow)}.links{display:flex;gap:25px;color:var(--muted);font-size:13px}.links a:hover{color:var(--mint)}.menu{display:none;background:none;border:1px solid var(--line);color:white;border-radius:9px;padding:8px 11px}
+.hero{position:relative;overflow:hidden;padding:108px 0 92px;background:radial-gradient(ellipse at 75% 35%,rgba(57,163,103,.17),transparent 42%),linear-gradient(135deg,#071512,#0a1c17 55%,#071512)}
+.hero:before,.hero:after{content:"";position:absolute;border:1px solid rgba(141,224,174,.12);border-radius:50%;width:520px;height:520px;right:-100px;top:-120px;box-shadow:0 0 0 45px rgba(141,224,174,.025),0 0 0 95px rgba(141,224,174,.02)}
+.hero:after{width:320px;height:320px;right:0;top:-20px;box-shadow:0 0 70px var(--glow),inset 0 0 60px rgba(141,224,174,.04)}
+.hero-inner{position:relative;z-index:1;max-width:760px}.eyebrow{color:var(--green);text-transform:uppercase;letter-spacing:.24em;font-size:11px;font-weight:700}.hero h1{font-size:clamp(42px,7vw,76px);line-height:1.04;letter-spacing:-.055em;margin:20px 0}.hero h1 span{color:var(--green)}.lead{max-width:620px;color:#c0d1c6;font-size:18px}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:32px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:6px;font-size:13px;font-weight:700;letter-spacing:.04em;border:1px solid var(--green);transition:.2s}.btn.primary{background:var(--green);color:#082016}.btn.secondary{color:var(--mint);border-color:var(--line)}.btn:hover{transform:translateY(-2px);box-shadow:0 8px 28px var(--glow)}
+.section{padding:82px 0}.section.alt{background:#091a15;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.section-head{max-width:690px;margin-bottom:34px}.kicker{color:var(--green);font-size:11px;text-transform:uppercase;letter-spacing:.2em;font-weight:700}.section h2{font-size:clamp(29px,4vw,43px);line-height:1.12;letter-spacing:-.035em;margin:12px 0}.section-head p{color:var(--muted);margin:0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(145deg,rgba(16,42,34,.85),rgba(10,28,23,.9));border:1px solid var(--line);border-radius:12px;padding:25px;min-height:220px}.symbol{width:42px;height:42px;border:1px solid rgba(141,224,174,.35);border-radius:10px;display:grid;place-items:center;color:var(--green);font-size:19px;margin-bottom:22px}.card h3{margin:0 0 8px;font-size:18px}.card p{color:var(--muted);font-size:14px;margin:0}.statement{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.statement blockquote{margin:0;font-size:clamp(25px,3.5vw,39px);line-height:1.25;letter-spacing:-.03em}.statement blockquote span{color:var(--green)}.principles{display:grid;gap:16px}.principle{padding:17px 0;border-bottom:1px solid var(--line)}.principle b{color:var(--mint);display:block;margin-bottom:4px}.principle p{color:var(--muted);font-size:14px;margin:0}
+.banner{border:1px solid rgba(141,224,174,.22);border-radius:14px;padding:36px;background:radial-gradient(circle at 90% 10%,rgba(89,220,145,.13),transparent 38%),#0c211a;display:flex;justify-content:space-between;align-items:center;gap:25px}.banner h2{font-size:30px;margin:0 0 8px}.banner p{color:var(--muted);margin:0;max-width:590px}
+footer{padding:30px 0;color:var(--muted);font-size:12px;border-top:1px solid var(--line)}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot strong{color:var(--mint);letter-spacing:.12em}
+@media(max-width:760px){.links{display:none;position:absolute;top:76px;left:0;right:0;padding:18px 20px;background:#091a15;border-bottom:1px solid var(--line);flex-direction:column;gap:15px}.links.open{display:flex}.menu{display:block}.hero{padding:82px 0 72px}.hero:before{right:-340px}.grid{grid-template-columns:1fr}.statement{grid-template-columns:1fr;gap:25px}.banner{align-items:flex-start;flex-direction:column}.section{padding:64px 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#inicio"><span class="mark">✧</span><span>UNIDAD · SALUD · CONCIENCIA</span></a>
+<button class="menu" aria-label="Abrir menú" onclick="document.querySelector('.links').classList.toggle('open')">Menú</button>
+<nav class="links"><a href="#filosofia">Filosofía</a><a href="#salud">Salud integral</a><a href="#conciencia">Conciencia</a><a href="#contacto">Contacto</a></nav>
+</div></header>
+<main>
+<section class="hero" id="inicio"><div class="wrap"><div class="hero-inner">
+<div class="eyebrow">Una organización para seres humanos saludables y conscientes</div>
+<h1>Vivir en <span>unidad.</span><br>Elegir salud.<br>Despertar conciencia.</h1>
+<p class="lead">Somos una organización para seres humanos saludables y conscientes. Promovemos una forma integral de comprender la vida: cuidar el cuerpo, cultivar el equilibrio interior y relacionarnos con el mundo desde la conciencia y la responsabilidad.</p>
+<div class="actions"><a class="btn primary" href="#filosofia">Conoce nuestra visión</a><a class="btn secondary" href="#contacto">Solicitar información</a></div>
+</div></div></section>
+<section class="section" id="filosofia"><div class="wrap">
+<div class="section-head"><div class="kicker">Nuestra filosofía</div><h2>Tres principios. Una manera consciente de vivir.</h2><p>Unidad, Salud y Conciencia no son conceptos aislados: se complementan y se expresan en nuestras decisiones cotidianas.</p></div>
+<div class="grid">
+<article class="card"><div class="symbol">◉</div><h3>Unidad</h3><p>Convivir y construir en comunidad, reconociendo la dignidad de los demás y respetando los límites de cada persona.</p></article>
+<article class="card"><div class="symbol">⌁</div><h3>Salud</h3><p>Cuidar de manera integral el cuerpo, la mente y las emociones, con hábitos responsables y atención preventiva.</p></article>
+<article class="card"><div class="symbol">✧</div><h3>Conciencia</h3><p>Observar, comprender y decidir con claridad, presencia y responsabilidad sobre nuestra propia vida.</p></article>
+</div></div></section>
+<section class="section alt" id="salud"><div class="wrap statement">
+<div><div class="kicker">Salud integral</div><h2>El bienestar se construye todos los días.</h2><p style="color:var(--muted)">Compartimos información y orientación general para fortalecer la prevención, los hábitos saludables y una relación más consciente con nuestro entorno.</p></div>
+<div class="principles"><div class="principle"><b>Prevención y educación</b><p>Información clara para reconocer hábitos de riesgo y tomar mejores decisiones.</p></div><div class="principle"><b>Nutrición consciente</b><p>Reflexión práctica sobre alimentación, hidratación y cuidado cotidiano.</p></div><div class="principle"><b>Equilibrio emocional</b><p>Espacios de reflexión sobre presencia, autocuidado y relaciones saludables.</p></div></div>
+</div></section>
+<section class="section" id="conciencia"><div class="wrap statement">
+<blockquote>“La espiritualidad no está separada de la vida: <span>es la vida vivida con conciencia y presencia.</span>”</blockquote>
+<div><div class="kicker">Conciencia y desarrollo humano</div><h2>Una visión abierta, respetuosa y práctica.</h2><p style="color:var(--muted)">Integramos reflexión filosófica, espiritualidad aplicada y conexión con la naturaleza, sin imponer creencias. Cada persona conserva su libertad de pensamiento y decisión.</p></div>
+</div></section>
+<section class="section alt" id="contacto"><div class="wrap"><div class="banner">
+<div><div class="kicker">Acércate a la comunidad</div><h2>El primer paso es conversar.</h2><p>Si deseas conocer nuestras actividades, recibir información o participar en los espacios de orientación, ponte en contacto con nosotros.</p></div>
+<div class="actions" style="margin-top:0"><a class="btn primary" href="https://www.facebook.com/share/18VVtGPXg7/" target="_blank" rel="noopener">Página de Facebook ↗</a><a class="btn secondary" href="https://wa.me/529515886548" target="_blank" rel="noopener">Contactar por WhatsApp ↗</a></div>
+</div></div></section>
+</main>
+<footer><div class="wrap foot"><strong>UNIDAD · SALUD · CONCIENCIA</strong><span>Un proyecto de educación, bienestar y desarrollo humano.</span><span>WhatsApp: 951 588 6548</span><span>© 2026</span></div></footer>
+</body></html>
